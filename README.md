@@ -1,0 +1,2 @@
+This file contains total information about employees in a company, this fie contains name of employees ,id of the employee,gender of employee,and address of employee, when they were joined in a company and date of started work and how much salary they earned for a month and the type of work they was doing these are the information can be mentioned in the file 
+This total information can be clear and removed null values and free of duplicates
